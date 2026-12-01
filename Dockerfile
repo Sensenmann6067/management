@@ -12,7 +12,7 @@ RUN mvn package -DskipTests -q
 FROM eclipse-temurin:21-jdk
 
 # VULN: Running as root instead of a dedicated user (Checkov CKV_DOCKER_8)
-USER root
+Line 15: USER appuser
 
 # VULN: Missing HEALTHCHECK directive (Checkov CKV_DOCKER_2)
 
