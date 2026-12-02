@@ -15,6 +15,7 @@ resource "aws_security_group" "allow_all_ssh" {
   description = "Allow SSH inbound traffic from anywhere"
 
   ingress {
+    description = "Allow SSH inbound traffic from anywhere"
     from_port   = 22
     to_port     = 22
     protocol    = "tcp"
@@ -22,6 +23,7 @@ resource "aws_security_group" "allow_all_ssh" {
   }
 
   egress {
+    description = "Allow all outbound traffic"
     from_port   = 0
     to_port     = 0
     protocol    = "-1"
