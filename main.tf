@@ -6,7 +6,7 @@ provider "aws" {
 # VULN: Missing encryption (CKV_AWS_19)
 resource "aws_s3_bucket" "insecure_bucket" {
   bucket = "my-java-app-insecure-bucket-12345"
-  acl    = "public-read"
+  acl    = "private"
 }
 
 # VULN: Security Group allows SSH from anywhere (CKV_AWS_24)
